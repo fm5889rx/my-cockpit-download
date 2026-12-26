@@ -6,8 +6,8 @@
 
 | お使いのパソコン | ファイル |
 | --- | --- |
-| Mac（Intel・Appleシリコン） | `MyCockpit_..._universal.dmg` |
-| Windows（x64） | `MyCockpit_..._x64-setup.exe` |
+| Mac（Intel・Appleシリコン） | `MyCockpit_mac.dmg` |
+| Windows（x64・ARM） | `MyCockpit_windows_setup.exe` |
 
 ## インストール
 
